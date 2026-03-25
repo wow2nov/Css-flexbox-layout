@@ -1,0 +1,56 @@
+
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+  }
+  
+  
+  body {
+    height: 100vh;
+    display: flex;
+    flex-direction: column;
+    font-family: serif;
+  }
+  
+
+  header {
+    background: teal;
+    color: black;
+    text-align: center;
+    padding: 20px;
+  }
+
+  .main {
+    flex: 1; 
+    display: flex;
+  }
+  
+
+  nav, article, aside {
+    background: orange;
+    border: 1px solid white;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+  }
+  
+  
+  nav {
+    flex: 1; 
+  }
+  
+  article {
+    flex: 2; 
+  }
+  
+  aside {
+    flex: 1; 
+  }
+  
+ 
+  footer {
+    background: khaki;
+    text-align: center;
+    padding: 20px;
+  }
